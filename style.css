@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    justify-items: center;
+    font-family: 'poppins', sans-serif;
+}
+
+.heading {
+    margin-bottom: 10px;
+    font-family: 'bangers', sans-serif;
+    font-size: 40px;
+    color: rgb(255, 115, 0);
+    text-shadow: 1px 1px 2px black;
+}
+
+.instructions {
+    margin-bottom: 10px;
+    font-size: 25px;
+    color: rgb(0, 55, 138);
+    font-weight: 500;
+}
+
+.word-box {
+    text-align: center;
+    width: 1300px;
+    padding: 10px;
+    background-color: aliceblue;
+    box-shadow: 1px 1px 2px black;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.words {
+    padding: 10px;
+    font-size: 25px;
+    color: rgb(0, 78, 146);
+    font-weight: 500;
+}
+
+.container {
+    display: flex;
+    font-size: 22px;
+    color: rgb(60, 53, 107);
+    gap: 10px;
+}
+
+.grid-container {
+    width: 620px;
+    display: grid;
+    grid-template-columns: 20% 80%;
+}
+
+.items {
+    padding: 5px;
+    justify-content: flex-start;
+    max-width: 600px;
+}
+
+.names {
+    color: rgb(151, 0, 197);
+    font-weight: 500;
+}
+
+.inputs {
+    text-align: center;
+    width: 55px;
+    height: 25px;
+    border-style: none;
+    border-bottom: 1px solid skyblue;
+    color: rgb(0, 89, 141);
+    font-weight: 600;
+    margin-left: 0px;
+    margin-right: 0px;
+    font-size: 22px;
+    border-radius: 5px;
+}
+
+#input1 {
+    width: 60px;
+}
+
+#input2 {
+    width: 90px;
+}
+
+#input3 {
+    width: 60px;
+}
+
+
+#input4 {
+    width: 90px;
+}
+
+
+#input5 {
+    width: 60px;
+}
+
+#input6 {
+    width: 90px;
+}
+
+#input7 {
+    width: 90px;
+}
+
+#input8 {
+    width: 90px;
+}
+
+#input9 {
+    width: 60px;
+}
+
+#input10 {
+    width: 60px;
+}
+
+#input11 {
+    width: 90px;
+}
+
+#input12 {
+    width: 70px;
+}
+
+#input13 {
+    width: 80px;
+}
+
+
+
