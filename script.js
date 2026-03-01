@@ -31,7 +31,7 @@ const word13 = document.getElementById('word13-I-m')
 
 
 input1.addEventListener('keyup', (e) => {
-    if (input1.value === "I am") {
+    if (input1.value === "I am" || input1.value === "I'm") {
         audio = document.getElementById('correct')
         audio.play()
         word4.style.color = 'red'
@@ -55,7 +55,7 @@ input2.addEventListener('keyup', (e) => {
 })
 
 input3.addEventListener('keyup', (e) => {
-    if (input3.value === "I'm") {
+    if (input3.value === "I'm" || input3.value === "I am" ) {
         audio = document.getElementById('correct')
         audio.play()
         word7.style.color = 'red'
@@ -67,7 +67,7 @@ input3.addEventListener('keyup', (e) => {
 })
 
 input4.addEventListener('keyup', (e) => {
-    if (input4.value === "You're") {
+    if (input4.value === "You're"|| input4.value === "You are") {
         audio = document.getElementById('correct')
         audio.play()
         word8.style.color = 'red'
@@ -103,7 +103,7 @@ input6.addEventListener('keyup', (e) => {
 })
 
 input7.addEventListener('keyup', (e) => {
-    if (input7.value === "You are") {
+    if (input7.value === "You are" || input7.value === "You're") {
         audio = document.getElementById('correct')
         audio.play()
         word10.style.color = 'red'
@@ -139,7 +139,7 @@ input9.addEventListener('keyup', (e) => {
 })
 
 input10.addEventListener('keyup', (e) => {
-    if (input10.value === "I'm") {
+    if (input10.value === "I'm" || input10.value === "I am") {
         audio = document.getElementById('correct')
         audio.play()
         word13.style.color = 'red'
@@ -163,7 +163,7 @@ input11.addEventListener('keyup', (e) => {
 })
 
 input12.addEventListener('keyup', (e) => {
-    if (input12.value === "we're") {
+    if (input12.value === "we're" || input12.value === "we are" ) {
         audio = document.getElementById('correct')
         audio.play()
         word6.style.color = 'red'
